@@ -102,7 +102,7 @@ public class OrebfuscatorProximityConfig extends AbstractWorldConfig implements 
       return;
     }
 
-    final BlockParser blockParser = blockParserFactory.excludeAir();
+    final BlockParser blockParser = blockParserFactory.includeAir();
 
     boolean isEmpty = true;
     for (ConfigurationSection block : blockSection.getSubSections()) {
