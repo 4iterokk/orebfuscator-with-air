@@ -43,7 +43,7 @@ public class OrebfuscatorObfuscationConfig extends AbstractWorldConfig implement
       ConfigParsingContext context) {
     context = context.section("hiddenBlocks");
 
-    final BlockParser blockParser = blockParserFactory.excludeAir();
+    final BlockParser blockParser = blockParserFactory.includeAir();
 
     boolean isEmpty = true;
     for (String value : section.getStringList("hiddenBlocks")) {
