@@ -1,9 +1,9 @@
 api-version: 1.16
 folia-supported: true
 
-name: ${project.parent.name}
-version: ${project.version}
-description: '${project.parent.description}'
+name: Orebfuscator
+version: 5.5.7
+description: ''
 
 author: Ingrim4
 authors: [NgLoader, lishid, SydMontague, ProgrammerDan, Aleksey-Terzi]
